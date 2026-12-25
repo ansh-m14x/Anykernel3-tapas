@@ -7,7 +7,7 @@
 # Global properties
 # shellcheck disable=SC2289
 properties() { '
-kernel.string=by Project-Cryo @ github
+kernel.string=by Ansh-m14x @ github
 do.devicecheck=1
 do.modules=0
 do.systemless=0
